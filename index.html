@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda digital de PRV Game</title>
+  <link rel="stylesheet" href="css/style.css">   
+</head>
+
+<body>
+  <div class="header">
+    <img src="fotos/logo(2).png" alt="Logo PRV Game" class="imagenlogo">
+    <h1>PRV Game</h1>
+    <button id="menu" onclick="mostrarMenu()">Menu</button>
+    <div id="referencias">
+      <a href="#">Inicio</a>
+      <a href="#">Productos</a>
+      <a href="#">Contacto</a>
+  </div>
+  </div>
+  <div class="contenido">
+    <h1>Juegos en Stock:</h1>  
+    <!-- Imagenes -->
+    <div class="imagenes">
+    <img src="fotos/logos/nintendo.png" alt="Juego luigi o GTA" class="imagen" id="1">
+    <img src="fotos/logos/losdosh.png" alt="Juego marioparty o God Of War" class="imagen" id="2">
+    <img src="fotos/logos/play.png" alt="Juego mariokart o Spider-Man 2" class="imagen" id="3">
+    </div>
+    <!-- Plataforma -->
+    <label for="plataforma">Elige una plataforma:</label>
+    <select id="plataforma"  onchange="actualizarOpciones(); cambiarPlataforma();">
+      <option disabled selected>Elige plataforma</option>
+      <option >Nintendo Switch</option>
+      <option >Play 5</option>
+    </select>
+    <!-- Juegos -->
+    <label for="opciones">Elige un juego:</label>
+    <select id="opciones" onchange="mostrarPrecio()">
+      <option disabled selected>Elige una opción</option>
+    </select>    
+      <!-- Precio -->
+    <p id="precio">Precio: 0 €</p>
+    <!--Botones para la informacion del juego-->
+    
+     <!-- Cantidad -->
+    <label for="numero">Número de unidades:</label>
+    <input type="number" id="numero" min="1">
+    <!-- Botón -->
+    <button class="button-negro" onclick="calcularTotal()">Calcular Total</button>
+    <!-- Total -->
+    <p id="total">Total: 0 €</p>
+    </div>
+    <div class="contenido">
+        <form class="formulario" onsubmit="return validarFormulario(event)">
+        <h2>Datos de compra</h2>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+        <label for="correo">Correo electrenico</label>
+        <input type="email" id="correo" name="correo" placeholder="Tu correo">
+        <label for="direccion">Dirección</label>
+        <input type="text" id="direccion" name="direccion" placeholder="Tu dirección">
+        <button class="button-negro" type="submit">Enviar</button>
+      </form>
+    </div>
+  <div class="footer">
+    <p>© 2026 PRV Game</p>
+  </div>
+  <script src="js/script.js"></script> 
+</body>
+</html>

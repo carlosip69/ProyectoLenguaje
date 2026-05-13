@@ -1,0 +1,122 @@
+/* ESTILO GENERAL DE LA PÁGINA */
+body {
+  font-family: Arial, sans-serif; /* Fuente limpia y sencilla */
+  margin: 0; /* Quitas márgenes por defecto del navegador */
+  padding: 0; /* Quitas relleno por defecto */
+  background: white; /* Fondo blanco general */
+}
+
+/* CABECERA */
+.header {
+  background: #0066FF; /* Azul principal (muy bien elegido 👍) */
+  color: white; /* Texto blanco */
+  padding: 20px; /* Espaciado interno */
+  display: flex; /* Flexbox para alinear elementos */
+  align-items: center; /* Centra verticalmente */
+  justify-content: center; /* Centra horizontalmente */
+  position: relative; /* Necesario para posicionar elementos absolutos dentro */
+}
+
+/* CONTENIDO PRINCIPAL */
+.contenido {
+  background: white;
+  width: 80%; /* Ancho adaptable */
+  max-width: 700px; /* Máximo tamaño */
+  margin: 20px auto; /* Centrado horizontal */
+  padding: 40px; /* Espaciado interno grande */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Sombra suave */
+  text-align: center; /* Centras texto */
+}
+
+/* INPUTS Y SELECTS */
+select,
+input {
+  width: 100%; /* Ocupan todo el ancho */
+  padding: 10px; /* Espaciado interno */
+  margin-top: 15px; /* Separación arriba */
+  border-radius: 5px; /* Bordes suaves */
+  border: 1px solid #ccc; /* Borde gris claro */
+  box-sizing: border-box; /* IMPORTANTE: incluye padding dentro del ancho */
+}
+
+/* BOTÓN PRINCIPAL */
+.button-negro {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none; /* Sin borde */
+  background: #0066FF; /* Azul principal */
+  color: white;
+  border-radius: 5px;
+  cursor: pointer; /* Mano al pasar el ratón */
+}
+
+/* EFECTO AL PASAR EL RATÓN */
+.button-negro:hover {
+  background: #4DA3FF; /* Azul más claro al hover */
+}
+
+/* TEXTO DE PRECIO Y TOTAL */
+#precio,
+#total {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold; /* Texto más fuerte */
+}
+
+/* PIE DE PÁGINA */
+.footer {
+  background: #0066FF;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* LOGO */
+.imagenlogo {
+  width: 100px;
+  border-radius: 10px;
+  position: absolute; /* Lo sacas del flujo normal */
+  left: 20px; /* Pegado a la izquierda */
+}
+
+/* IMÁGENES DE JUEGOS */
+.imagen {
+  width: 200px;
+  border-radius: 10px;
+}
+
+/* LABELS */
+label {
+  display: block; /* Ocupan línea completa */
+  text-align: left; /* Alineadas a la izquierda */
+  margin-top: 20px; /* Separación */
+}
+
+/* BOTÓN MENU */
+#menu {
+  position: absolute;
+  right: 20px; /* A la derecha */
+  top: 50%; /* Centro vertical */
+  transform: translateY(-50%); /* Ajuste fino de centrado */
+}
+
+/* MENÚ DESPLEGABLE */
+#referencias {
+  display: none; /* Oculto por defecto */
+  position: absolute;
+  right: 20px;
+  top: 70px;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* LINKS DEL MENÚ */
+#referencias a {
+  display: block; /* Uno debajo de otro */
+  color: black;
+  text-decoration: none; /* Sin subrayado */
+  margin: 5px 0;
+}
